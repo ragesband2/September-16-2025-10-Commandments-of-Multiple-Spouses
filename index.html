@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Commandments of Multiple Spouses</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .commandment {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .image-container {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 999;
+        }
+        
+        img {
+            max-width: 400px;
+            border-radius: 5px;
+        }
+        
+        .close-btn {
+            float: right;
+            cursor: pointer;
+            font-size: 24px;
+            color: #aaa;
+        }
+        
+        .close-btn:hover {
+            color: #333;
+        }
+        
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg) saturate(100%); }
+            25% { filter: hue-rotate(90deg) saturate(150%); }
+            50% { filter: hue-rotate(180deg) saturate(200%); }
+            75% { filter: hue-rotate(270deg) saturate(150%); }
+            100% { filter: hue-rotate(360deg) saturate(100%); }
+        }
+        
+        @keyframes glowPulse {
+            0% { box-shadow: 0 0 20px #ff0000; }
+            16.66% { box-shadow: 0 0 30px #ff8000; }
+            33.33% { box-shadow: 0 0 40px #ffff00; }
+            50% { box-shadow: 0 0 50px #00ff00; }
+            66.66% { box-shadow: 0 0 40px #0080ff; }
+            83.33% { box-shadow: 0 0 30px #8000ff; }
+            100% { box-shadow: 0 0 20px #ff0000; }
+        }
+        
+        .animate-hue {
+            animation: hueShift 2s ease-in-out infinite;
+        }
+        
+        .animate-glow {
+            animation: glowPulse 2s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <h1>10 Commandments of Multiple Spouses</h1>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Commandment</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="commandment" data-text="Makipagkaibigan ka sa mga babae.">
+                <td>1</td>
+                <td>Makipagkaibigan ka sa mga babae.</td>
+            </tr>
+            <tr class="commandment" data-text="Maraming magkakagusto sayo.">
+                <td>2</td>
+                <td>Maraming magkakagusto sayo.</td>
+            </tr>
+            <tr class="commandment" data-text="Kapag may iba nagreject may bagong darating.">
+                <td>3</td>
+                <td>Kapag may iba nagreject may bagong darating.</td>
+            </tr>
+            <tr class="commandment" data-text="Ang gusto nina third party iwan si ex focus sa bago.">
+                <td>4</td>
+                <td>Ang gusto nina third party iwan si ex focus sa bago.</td>
+            </tr>
+            <tr class="commandment" data-text="ex vs bago hindi makamove on pero may iba e pero kasi gusto ni third party wag na mahalin ang nakaraan para hindi kayo magdrama.">
+                <td>5</td>
+                <td>ex vs bago hindi makamove on pero may iba e pero kasi gusto ni third party wag na mahalin ang nakaraan para hindi kayo magdrama.</td>
+            </tr>
+            <tr class="commandment" data-text="mangalahati si third parties sa lahat pero walang pangangalunya kayna ex">
+                <td>6</td>
+                <td>mangalahati si third parties sa lahat pero walang pangangalunya kayna ex</td>
+            </tr>
+            <tr class="commandment" data-text="Kapag gusto nina third party tayo na sila manligaw para ako hindi manligaw atlis walang rejection.">
+                <td>7</td>
+                <td>Kapag gusto nina third party tayo na sila manligaw para ako hindi manligaw atlis walang rejection.</td>
+            </tr>
+            <tr class="commandment" data-text="Kapag bumalik si ex kahit single o may iba iwan nayan kaagad ayaw ni third party na babalikan si ex na may iiba.">
+                <td>8</td>
+                <td>Kapag bumalik si ex kahit single o may iba iwan nayan kaagad ayaw ni third party na babalikan si ex na may iiba.</td>
+            </tr>
+            <tr class="commandment" data-text="Polygamy na kasi tayo.">
+                <td>9</td>
+                <td>Polygamy na kasi tayo.</td>
+            </tr>
+            <tr class="commandment" data-text="mahal ko sila yung mahal kita wag ka stick to 1 ang tawag sayo tanga">
+                <td>10</td>
+                <td>mahal ko sila yung mahal kita wag ka stick to 1 ang tawag sayo tanga</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <div class="overlay"></div>
+    <div class="image-container">
+        <span class="close-btn">&times;</span>
+        <img id="display-image" src="" alt="Commandment Image">
+        <p id="display-text"></p>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const commandments = document.querySelectorAll('.commandment');
+            const overlay = document.querySelector('.overlay');
+            const imageContainer = document.querySelector('.image-container');
+            const displayImage = document.getElementById('display-image');
+            const displayText = document.getElementById('display-text');
+            const closeBtn = document.querySelector('.close-btn');
+            
+            // Initialize speech synthesis
+            const synth = window.speechSynthesis;
+            
+            commandments.forEach(commandment => {
+                commandment.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text');
+                    
+                    // Set image source (random image based on commandment number)
+                    const commandmentNumber = Array.from(commandments).indexOf(this) + 1;
+                    displayImage.src = `https://picsum.photos/seed/commandment${commandmentNumber}/400/300.jpg`;
+                    
+                    // Set text
+                    displayText.textContent = text;
+                    
+                    // Show overlay and image container
+                    overlay.style.display = 'block';
+                    imageContainer.style.display = 'block';
+                    
+                    // Start animations
+                    setTimeout(() => {
+                        displayText.classList.add('animate-hue');
+                        displayImage.classList.add('animate-glow');
+                    }, 100);
+                    
+                    // Speak the text
+                    if ('speechSynthesis' in window) {
+                        const utterance = new SpeechSynthesisUtterance(text);
+                        utterance.lang = 'tl-PH'; // Tagalog language
+                        utterance.rate = 0.8; // Slightly slower for better understanding
+                        synth.speak(utterance);
+                    }
+                });
+            });
+            
+            // Close button functionality
+            closeBtn.addEventListener('click', function() {
+                overlay.style.display = 'none';
+                imageContainer.style.display = 'none';
+                
+                // Remove animations
+                displayText.classList.remove('animate-hue');
+                displayImage.classList.remove('animate-glow');
+                
+                // Stop speech
+                synth.cancel();
+            });
+            
+            // Close when clicking overlay
+            overlay.addEventListener('click', function() {
+                overlay.style.display = 'none';
+                imageContainer.style.display = 'none';
+                displayText.classList.remove('animate-hue');
+                displayImage.classList.remove('animate-glow');
+                synth.cancel();
+            });
+        });
+    </script>
+</body>
+</html>
